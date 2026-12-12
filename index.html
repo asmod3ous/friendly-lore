@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Epic Seven lore compendium</title>
+<meta name="claude:search" content="Bilingual (Spanish and English) Epic Seven lore compendium built from a JSON database: an interactive timeline of every era and episode with full chapter summaries, character annexes, hidden stories, a searchable character index, glossary and hero variants. Includes Episode 6 Part 2 Ashen Apocalypse. Dark starry fantasy styling with gold and teal accents.">
+<meta name="description" content="Epic Seven lore compendium / Compendio del lore de Epic Seven">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+ <div class="wrap">
+  <h1 id="h-title">Epic Seven: compendio del lore</h1>
+  <p id="h-intro"></p>
+  <div class="bar">
+   <div class="seg" role="group" aria-label="Idioma / Language">
+    <button id="l-es" aria-pressed="true">Español</button><button id="l-en" aria-pressed="false">English</button>
+   </div>
+   <input id="q" type="search" autocomplete="off" aria-label="Buscar / Search">
+  </div>
+  <nav class="tabs" id="tabs" aria-label="Secciones"></nav>
+ </div>
+</header>
+<section class="news" id="news" hidden><div class="wrap"><div><h2 id="n-h"></h2><p id="n-p"></p></div><button id="n-go"></button></div></section>
+<main class="wrap" id="main"><p class="load">Cargando… / Loading…</p></main>
+<footer><div class="wrap" id="foot"></div></footer>
+<script src="data/lore.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
