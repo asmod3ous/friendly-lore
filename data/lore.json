@@ -61,6 +61,45 @@
     "url": "https://arca.live/b/epic7/191898917",
     "src": "f"
    }
+  ],
+  "lanes": [
+   {
+    "id": "main",
+    "name": {
+     "es": "Historia principal",
+     "en": "Main story"
+    }
+   },
+   {
+    "id": "ep6",
+    "name": {
+     "es": "Episodio 6 por partes",
+     "en": "Episode 6 parts"
+    }
+   },
+   {
+    "id": "eras",
+    "name": {
+     "es": "Eras anteriores",
+     "en": "Earlier eras"
+    }
+   }
+  ],
+  "markers": [
+   {
+    "date": "2025-04-10",
+    "name": {
+     "es": "Origin: Ep. 1 rehecho",
+     "en": "Origin: Ep. 1 remade"
+    }
+   },
+   {
+    "date": "2026-12-02",
+    "name": {
+     "es": "Anuncio del elemento Aether",
+     "en": "Aether element announced"
+    }
+   }
   ]
  },
  "arcs": [
@@ -461,9 +500,10 @@
        "type": "bullet",
        "src": "f",
        "text": {
-        "es": "Episodio 6, Parte 2: Taranor y Psyche. Kayron muere a manos de Nir, siervo de Nihilum, y Nihilum aparece al final.",
-        "en": "Episode 6, Part 2: Taranor and Psyche. Kayron dies at the hands of Nir, Nihilum's servant, and Nihilum appears at the end."
-       }
+        "es": "Episodio 6, Parte 2: Taranor y Psyche. Kayron muere a manos de Nil, siervo de Nihilum, y Nihilum aparece al final.",
+        "en": "Episode 6, Part 2: Taranor and Psyche. Kayron dies at the hands of Nil, Nihilum's servant, and Nihilum appears at the end."
+       },
+       "spoiler": true
       }
      ]
     }
@@ -667,7 +707,18 @@
       }
      ]
     }
-   ]
+   ],
+   "release": {
+    "start": "2026-08-27",
+    "end": null,
+    "approx": false,
+    "lane": "eras",
+    "heroes": [
+     "Lisette",
+     "Kain",
+     "Politis"
+    ]
+   }
   },
   {
    "id": "era5",
@@ -867,7 +918,18 @@
       }
      ]
     }
-   ]
+   ],
+   "release": {
+    "start": "2025-12-18",
+    "end": "2026-08-26",
+    "approx": false,
+    "lane": "eras",
+    "heroes": [
+     "Aki",
+     "Diene",
+     "Hecate"
+    ]
+   }
   },
   {
    "id": "era6",
@@ -1234,7 +1296,18 @@
       }
      ]
     }
-   ]
+   ],
+   "release": {
+    "start": "2025-04-10",
+    "end": "2025-12-17",
+    "approx": false,
+    "lane": "eras",
+    "heroes": [
+     "Victorika",
+     "Krau",
+     "Rinak"
+    ]
+   }
   },
   {
    "id": "ep1",
@@ -1755,7 +1828,18 @@
       }
      ]
     }
-   ]
+   ],
+   "release": {
+    "start": "2018-08-31",
+    "end": "2019-06-11",
+    "approx": false,
+    "lane": "main",
+    "heroes": [
+     "Ras",
+     "Mercedes",
+     "Vildred"
+    ]
+   }
   },
   {
    "id": "ep1e",
@@ -2398,7 +2482,18 @@
       }
      ]
     }
-   ]
+   ],
+   "release": {
+    "start": "2019-06-12",
+    "end": "2020-04-02",
+    "approx": false,
+    "lane": "main",
+    "heroes": [
+     "Luluca",
+     "Violet",
+     "Straze"
+    ]
+   }
   },
   {
    "id": "ep3",
@@ -3403,7 +3498,18 @@
       }
      ]
     }
-   ]
+   ],
+   "release": {
+    "start": "2020-09-03",
+    "end": "2021-11-10",
+    "approx": false,
+    "lane": "main",
+    "heroes": [
+     "Schniel",
+     "Cecilia",
+     "Belian"
+    ]
+   }
   },
   {
    "id": "ep4",
@@ -4316,7 +4422,18 @@
       }
      ]
     }
-   ]
+   ],
+   "release": {
+    "start": "2021-11-11",
+    "end": "2023-11-08",
+    "approx": false,
+    "lane": "main",
+    "heroes": [
+     "Adin",
+     "Taeyou",
+     "Ran"
+    ]
+   }
   },
   {
    "id": "ep5",
@@ -5075,7 +5192,18 @@
       }
      ]
     }
-   ]
+   ],
+   "release": {
+    "start": "2023-11-09",
+    "end": "2026-04-22",
+    "approx": false,
+    "lane": "main",
+    "heroes": [
+     "Amid",
+     "Kane",
+     "Fumyr"
+    ]
+   }
   },
   {
    "id": "ep6a",
@@ -5362,7 +5490,18 @@
       }
      ]
     }
-   ]
+   ],
+   "release": {
+    "start": "2026-04-23",
+    "end": "2026-12-10",
+    "approx": false,
+    "lane": "ep6",
+    "heroes": [
+     "Salome",
+     "Kayron",
+     "Estelle"
+    ]
+   }
   },
   {
    "id": "ep6b",
@@ -5418,12 +5557,12 @@
       },
       {
        "name": {
-        "es": "Nir",
-        "en": "Nir"
+        "es": "Nil",
+        "en": "Nil"
        },
        "desc": {
-        "es": "Chica de lengua afilada que manda un escuadrón de nagas por orden de Kayron. Es Nilgal, el Acólito del veneno, revivido.",
-        "en": "A sharp-tongued girl commanding a naga squad on Kayron's orders. She is Nilgal, the Acolyte of poison, revived."
+        "es": "Chica de lengua afilada que comanda un escuadrón de nagas por orden de Kayron y usa venenos potentes.",
+        "en": "A sharp-tongued girl who commands a naga squad on Kayron's orders and uses potent poisons."
        }
       },
       {
@@ -5444,7 +5583,8 @@
        "text": {
         "es": "Psyche recibe a Kayron en su villa. A él no le importa lo ocurrido en Lunegrave ni el sacrificio de Salome, que considera parte de su plan, y condiciona su promesa a Psyche a los resultados que ella obtenga.",
         "en": "Psyche receives Kayron at her villa. He shows no concern for the Lunegrave events or Salome's sacrifice, which he calls part of his plan, and makes his promise to Psyche conditional on her results."
-       }
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
@@ -5452,7 +5592,8 @@
        "text": {
         "es": "Meses después de Lunegrave, una investigación conjunta de la Orden de la Espada Sagrada y los Apóstoles de la Rosa descubre que objetos del Grial Negro salen de la casa real de Taranor. Ludwig sospecha que Kayron usa Taranor como antes usó a Friedrich, y Aither autoriza una misión a Taranor.",
         "en": "Months after Lunegrave, a joint investigation by the Order of the Holy Sword and the Rose Apostles finds Black Grail items supplied from Taranor's royal house. Ludwig suspects Kayron is using Taranor as he once used Friedrich, and Aither authorises a mission to Taranor."
-       }
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
@@ -5460,7 +5601,8 @@
        "text": {
         "es": "En Taranor el grupo encuentra refugiados y bandidos goblin. Psyche ha organizado el socorro y promete reparar el daño hecho por Friedrich. Krau huyó después de que Psyche lo reprendiera.",
         "en": "In Taranor the party meets refugees and goblin bandits. Psyche has set up relief and promises to undo Friedrich's damage. Krau fled after Psyche scolded him."
-       }
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
@@ -5468,15 +5610,17 @@
        "text": {
         "es": "En Revenbloy, Psyche niega querer el trono y da al grupo autoridad para investigar a cualquiera en Taranor. Sus funcionarios se inquietan, pero ella dice que la investigación es un alivio.",
         "en": "In Revenbloy, Psyche denies wanting the throne and grants the party authority to investigate anyone in Taranor. Her officials are uneasy, but she calls the investigation a relief."
-       }
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
        "src": "f",
        "text": {
-        "es": "Fuera del palacio, una multitud furiosa rodea al grupo. Uno de ellos salva a una chica que resulta ser Nir: lo droga y se lo lleva secuestrado.",
-        "en": "Outside the palace an angry crowd surrounds the party. One member saves a girl who turns out to be Nir: she drugs him and kidnaps him."
-       }
+        "es": "Fuera del palacio, una multitud furiosa rodea al grupo. Uno de ellos salva a una chica que resulta ser Nil: lo droga y se lo lleva secuestrado.",
+        "en": "Outside the palace an angry crowd surrounds the party. One member saves a girl who turns out to be Nil: she drugs him and kidnaps him."
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
@@ -5484,7 +5628,8 @@
        "text": {
         "es": "Los asesinos Cidd y Coli explican que el Grial Negro revivió a muertos de la guerra como «retornados», colocó a Psyche como heredera y tomó el palacio. Krau, Eligos y Zieg desaparecieron al infiltrarse en la villa.",
         "en": "The assassins Cidd and Coli explain that the Black Grail revived war dead as “returnees”, installed Psyche as heir and took over the palace. Krau, Eligos and Zieg vanished while infiltrating the villa."
-       }
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
@@ -5492,7 +5637,8 @@
        "text": {
         "es": "Ivana descubre que los retornados son homúnculos con almas atrapadas. La multitud no le cree, y Charles planea que parte del grupo finja volver a Ezera mientras el resto se esconde.",
         "en": "Ivana finds that the returnees are homunculi with trapped souls. The crowd does not believe her, and Charles plans for part of the party to pretend to return to Ezera while the rest hide."
-       }
+       },
+       "spoiler": true
       }
      ]
     },
@@ -5599,17 +5745,19 @@
        "type": "bullet",
        "src": "f",
        "text": {
-        "es": "Kayron pierde casi todo su poder a manos de Nggdrasil y confiesa que su verdadero objetivo no es destruir Orbis sino salvar a la diosa Diche. Nir lo oye y lo decapita, y se queda con su dispositivo de observación, las seis almas demoníacas y los Ejecutores.",
-        "en": "Kayron loses most of his power to Nggdrasil and admits that his real goal is not to destroy Orbis but to save the goddess Diche. Nir hears this, beheads him and takes his observation device, the six demon souls and the Executors."
-       }
+        "es": "Kayron pierde casi todo su poder a manos de Nggdrasil y confiesa que su verdadero objetivo no es destruir Orbis sino salvar a la diosa Diche. Nil lo oye y lo decapita, y se queda con su dispositivo de observación, las seis almas demoníacas y los Ejecutores.",
+        "en": "Kayron loses most of his power to Nggdrasil and admits that his real goal is not to destroy Orbis but to save the goddess Diche. Nil hears this, beheads him and takes his observation device, the six demon souls and the Executors."
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
        "src": "f",
        "text": {
-        "es": "Nir (Nilgal revivido) resulta ser un servidor directo de Nihilum que busca los fragmentos de Prima: por eso, a diferencia de otros Acólitos, siempre atacaba Dun Blyraia, cuyo Árbol del Mundo nació de uno de ellos. Tenebria acaba sometiéndose a Nir.",
-        "en": "Nir (a revived Nilgal) turns out to serve Nihilum directly, hunting Prima's fragments: that is why, unlike other Acolytes, he always attacked Dun Blyraia, whose World Tree grew from one of them. Tenebria ends up submitting to Nir."
-       }
+        "es": "Nil (Nilgal revivido) resulta ser un servidor directo de Nihilum que busca los fragmentos de Prima: por eso, a diferencia de otros Acólitos, siempre atacaba Dun Blyraia, cuyo Árbol del Mundo nació de uno de ellos. Tenebria acaba sometiéndose a Nil.",
+        "en": "Nil (a revived Nilgal) turns out to serve Nihilum directly, hunting Prima's fragments: that is why, unlike other Acolytes, he always attacked Dun Blyraia, whose World Tree grew from one of them. Tenebria ends up submitting to Nil."
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
@@ -5617,7 +5765,8 @@
        "text": {
         "es": "La escena final muestra a Nihilum, la estrella primordial que destruyó a Prima.",
         "en": "The final scene shows Nihilum, the primordial star that destroyed Prima."
-       }
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
@@ -5625,7 +5774,8 @@
        "text": {
         "es": "Ras, más emotivo desde que recibió la divinidad de Salome, sufre una escisión de su personalidad y ya no puede volver a ser como antes. Los fans especulan con un «Ras corrompido» de Oscuridad.",
         "en": "Ras, more emotional since receiving Salome's divinity, suffers a split in his personality and can no longer go back to how he was. Fans speculate about a corrupted Dark-element Ras."
-       }
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
@@ -5633,7 +5783,8 @@
        "text": {
         "es": "Psyche despierta como semidiosa en una escena de poder a escala de una ciudad. Una mención a «seis semidioses» hace pensar a los fans que habrá más héroes Aether.",
         "en": "Psyche awakens as a demigod in a city-scale display of power. A mention of “six demigods” leads fans to expect more Aether heroes."
-       }
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
@@ -5641,7 +5792,8 @@
        "text": {
         "es": "Nggdrasil drena a Krau, que aparece después junto a Psyche; Eligos entra en la historia por él.",
         "en": "Nggdrasil drains Krau, who later turns up with Psyche; Eligos enters the story because of him."
-       }
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
@@ -5649,7 +5801,8 @@
        "text": {
         "es": "Friedrich, encontrado tras la Guerra del Archidemonio con la mente de un bebé, se recupera al reencontrarse con Dürkel y es restaurado en el trono de Taranor una semana después de la desaparición de Kayron.",
         "en": "Friedrich, found after the Archdemon War with the mind of an infant, recovers after meeting Dürkel again and is restored to Taranor's throne a week after Kayron's disappearance."
-       }
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
@@ -5657,7 +5810,8 @@
        "text": {
         "es": "Ravi pelea brevemente y luego cambia de bando; recupera casi todos sus recuerdos y termina junto a Pyllis.",
         "en": "Ravi fights briefly, then switches sides; she recovers most of her memories and ends up with Pyllis."
-       }
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
@@ -5665,7 +5819,8 @@
        "text": {
         "es": "Sigret tiene un papel más claro, Ivana cura y ayuda a identificar a los retornados, Ludwig se recupera y Charles e Iseria se ausentan un tiempo.",
         "en": "Sigret gets a clearer role, Ivana heals and helps identify the returnees, Ludwig recovers, and Charles and Iseria leave for a while."
-       }
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
@@ -5673,7 +5828,8 @@
        "text": {
         "es": "Recepción en Corea: dividida. Se elogian las animaciones, el doblaje y el regreso de personajes del Episodio 1, pero muchos lo resumen como «cabeza de dragón, cola de serpiente» (empieza fuerte y termina flojo) y critican que las motivaciones de Psyche quedan poco claras.",
         "en": "Reception in Korea: divided. Animation, voice acting and the return of Episode 1 characters are praised, but many sum it up as “dragon's head, snake's tail” (strong start, weak finish) and feel Psyche's motivations are unclear."
-       }
+       },
+       "spoiler": true
       }
      ]
     },
@@ -5754,8 +5910,8 @@
       {
        "type": "sub",
        "text": {
-        "es": "Nir: chica misteriosa que manda un escuadrón de nagas por orden de Kayron y usa venenos potentes.",
-        "en": "Nir: a mysterious girl who commands a naga squad on Kayron's orders and uses potent poisons."
+        "es": "Nil: chica misteriosa que manda un escuadrón de nagas por orden de Kayron y usa venenos potentes.",
+        "en": "Nil: a mysterious girl who commands a naga squad on Kayron's orders and uses potent poisons."
        }
       },
       {
@@ -5782,7 +5938,18 @@
      ]
     }
    ],
-   "new": true
+   "new": true,
+   "release": {
+    "start": "2026-12-11",
+    "end": null,
+    "approx": false,
+    "lane": "ep6",
+    "heroes": [
+     "Psyche",
+     "Nil",
+     "Ravi"
+    ]
+   }
   },
   {
    "id": "future",
@@ -5833,8 +6000,8 @@
       {
        "type": "bullet",
        "text": {
-        "es": "✔ Elemento Aether (Éter) y la invocación Moonlight, que pasa a llamarse \"Galaxy Summon\". Héroes de la Parte 2: Psyche — The First Demigod (Caballera 5★ Aether, de la realeza colateral de Taranor, \"salvadora\" y nueva heredera al trono), Nir (líder de nagas venenosas al servicio de Kayron), Azure Blood Dancer Ravi (Ravi vuelve con poder de hielo y un hacha), Scythe of Illusion Sigret (Sigret vuelve y duda de su libre albedrío) y Apostle of the End Kayron.",
-        "en": "✔ The Aether element, and Moonlight summoning renamed \"Galaxy Summon\". Part 2 heroes: Psyche — The First Demigod (5★ Aether Knight, of Taranor's collateral royalty, \"saviour\" and new heir to the throne), Nir (leader of venomous nagas serving Kayron), Azure Blood Dancer Ravi (Ravi returns with ice power and an axe), Scythe of Illusion Sigret (Sigret returns and doubts her free will) and Apostle of the End Kayron."
+        "es": "✔ Elemento Aether (Éter) y la invocación Moonlight, que pasa a llamarse \"Galaxy Summon\". Héroes de la Parte 2: Psyche — The First Demigod (Caballera 5★ Aether, de la realeza colateral de Taranor, \"salvadora\" y nueva heredera al trono), Nil (líder de nagas venenosas al servicio de Kayron), Azure Blood Dancer Ravi (Ravi vuelve con poder de hielo y un hacha), Scythe of Illusion Sigret (Sigret vuelve y duda de su libre albedrío) y Apostle of the End Kayron.",
+        "en": "✔ The Aether element, and Moonlight summoning renamed \"Galaxy Summon\". Part 2 heroes: Psyche — The First Demigod (5★ Aether Knight, of Taranor's collateral royalty, \"saviour\" and new heir to the throne), Nil (leader of venomous nagas serving Kayron), Azure Blood Dancer Ravi (Ravi returns with ice power and an axe), Scythe of Illusion Sigret (Sigret returns and doubts her free will) and Apostle of the End Kayron."
        }
       },
       {
@@ -5976,9 +6143,10 @@
        "type": "bullet",
        "src": "f",
        "text": {
-        "es": "◆ Nihilum entra en escena y Nir se queda con los recursos de Kayron: la amenaza principal pasa del Archidemonio a la Nebulosa Oscura.",
-        "en": "◆ Nihilum takes the stage and Nir holds Kayron's assets: the main threat shifts from the Archdemon to the Dark Nebula."
-       }
+        "es": "◆ Nihilum entra en escena y Nil se queda con los recursos de Kayron: la amenaza principal pasa del Archidemonio a la Nebulosa Oscura.",
+        "en": "◆ Nihilum takes the stage and Nil holds Kayron's assets: the main threat shifts from the Archdemon to the Dark Nebula."
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
@@ -5986,7 +6154,8 @@
        "text": {
         "es": "◆ Kayron muere diciendo que quería salvar a Diche: queda abierta la pregunta de quién liberará a la diosa, y si su muerte es definitiva.",
         "en": "◆ Kayron dies saying he wanted to save Diche: it remains open who will free the goddess, and whether his death is final."
-       }
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
@@ -5994,7 +6163,8 @@
        "text": {
         "es": "◆ La escisión de la personalidad de Ras y la divinidad que le devolvió Salome quedan sin resolver.",
         "en": "◆ Ras's split personality and the divinity Salome returned to him are left unresolved."
-       }
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
@@ -6002,7 +6172,8 @@
        "text": {
         "es": "? Los «seis semidioses» y el elemento Aether apuntan a más héroes como Psyche.",
         "en": "? The “six demigods” and the Aether element point to more heroes like Psyche."
-       }
+       },
+       "spoiler": true
       },
       {
        "type": "bullet",
@@ -6201,8 +6372,8 @@
     {
      "type": "bullet",
      "text": {
-      "es": "Héroes nuevos de 2026 ligados al lore: Salome (ML, Episodio 6), Lisette (ML, Paraíso Perdido), Psyche — The First Demigod (Aether, Episodio 6, Parte 2), Nir.",
-      "en": "New 2026 heroes tied to the lore: Salome (ML, Episode 6), Lisette (ML, Paradise Lost), Psyche — The First Demigod (Aether, Episode 6, Part 2), Nir."
+      "es": "Héroes nuevos de 2026 ligados al lore: Salome (ML, Episodio 6), Lisette (ML, Paraíso Perdido), Psyche — The First Demigod (Aether, Episodio 6, Parte 2), Nil.",
+      "en": "New 2026 heroes tied to the lore: Salome (ML, Episode 6), Lisette (ML, Paradise Lost), Psyche — The First Demigod (Aether, Episode 6, Part 2), Nil."
      }
     }
    ],
