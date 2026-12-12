@@ -138,3 +138,5 @@ footer p{max-width:90ch}
 .cbar .lab{position:sticky;left:162px;display:flex;align-items:center;gap:8px;min-width:0;flex:0 1 auto;overflow:hidden}
 .cbar .heads{position:sticky;right:10px}
 @media(max-width:600px){.cbar .lab{left:104px}}
+.heads b{position:relative;overflow:hidden}
+.heads img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%;background:#1b2130}

@@ -112,6 +112,8 @@ const d0=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
 const today=()=>{const t=new Date();return new Date(t.getFullYear(),t.getMonth(),t.getDate())};
 const ini=n=>n.split(/\s+/).map(w=>w[0]).join("").slice(0,2).toUpperCase();
 let clock=null;
+const slug=n=>n.toLowerCase().replace(/['’]/g,"").trim().replace(/\s+/g,"-");
+const pic=n=>{const P=DB.meta.portraits;return P?`<img src="${esc(P.base.replace("{slug}",slug(n)))}" alt="" loading="lazy" referrerpolicy="no-referrer">`:""};
 function vCalendar(){
  const u=UI[S.lang],c=u.cal,px=PX[S.zoom],now=today();
  const start=new Date(2018,6,1),end=new Date(now.getFullYear(),now.getMonth()+(S.zoom==="month"?2:6),1);
@@ -136,7 +138,7 @@ function vCalendar(){
    const days=Math.round(((live?now:e)-s)/DAY);
    const chip=live?`${c.ongoing} · ${days}${c.days}`:`${days}${c.days}`;
    const w=X(e)-X(s);
-   const heads=w>330?`<span class="heads">${r.heroes.map(h=>`<b title="${esc(h)}">${esc(ini(h))}</b>`).join("")}</span>`:"";
+   const heads=w>330?`<span class="heads">${r.heroes.map(h=>`<b title="${esc(h)}">${esc(ini(h))}${pic(h)}</b>`).join("")}</span>`:"";
    return `<button class="cbar${live?" live":""}" data-bar="${a.id}" style="left:${X(s)}px;width:${w}px;--c:${COL[a.group]}" title="${esc(L(a.title))} · ${esc(r.start)}${r.end?" → "+esc(r.end):""} — ${c.open}">
 <span class="lab"><span class="chip">${esc(chip)}</span><span class="bt">${esc(L(a.title))}</span>${a.new?`<span class="new">${u.new}</span>`:""}</span>${heads}</button>`}).join("");
   return `<div class="lane"><div class="ll">${esc(L(l.name))}</div><div class="lt" style="width:${W}px">${bars}</div></div>`}).join("");
@@ -192,6 +194,7 @@ $("main").addEventListener("click",e=>{
 $("main").addEventListener("change",e=>{if(e.target.id==="spl"){S.spoil=e.target.checked;render();return}if(e.target.id==="hid"){S.hidden=e.target.checked;document.querySelector(".tl")?.classList.toggle("hide-hidden",!S.hidden);save()}});
 $("main").addEventListener("toggle",e=>{const d=e.target;if(d.dataset&&d.dataset.id&&!S.q){d.open?S.open.add(d.dataset.id):S.open.delete(d.dataset.id)}},true);
 $("main").addEventListener("keydown",e=>{const sp=e.target.closest(".spo");if(sp&&(e.key==="Enter"||e.key===" ")){e.preventDefault();sp.classList.add("on")}});
+document.addEventListener("error",e=>{if(e.target.tagName==="IMG"&&e.target.closest(".heads"))e.target.remove()},true);
 addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h.startsWith("arc-")&&byId[h.slice(4)])goArc(h.slice(4));else render()});
 
 render();

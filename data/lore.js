@@ -85,6 +85,10 @@ window.LORE = {
     }
    }
   ],
+  "portraits": {
+   "base": "https://epic7db.com/images/heroes/{slug}.webp",
+   "source": "https://epic7db.com"
+  },
   "markers": [
    {
     "date": "2025-04-10",

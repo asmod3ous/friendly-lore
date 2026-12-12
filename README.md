@@ -54,4 +54,6 @@ Para editar el contenido cambia `data/lore.json` y vuelve a generar `data/lore.j
 python3 -c "import json;d=open('data/lore.json',encoding='utf-8').read();open('data/lore.js','w',encoding='utf-8').write('window.LORE = '+d+';\n')"
 ```
 
+Retratos del calendario: [epic7db.com](https://epic7db.com) (si alguno no carga se muestran las iniciales).
+
 Proyecto de fans sin relación con Smilegate. / Fan project, not affiliated with Smilegate.
