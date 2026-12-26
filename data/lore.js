@@ -5,7 +5,7 @@ window.LORE = {
    "en": "Epic Seven: lore compendium"
   },
   "pdfDate": "2026-12-04",
-  "updated": "2026-12-11",
+  "updated": "2026-12-26",
   "note": {
    "es": "Contenido del compendio PDF (4/12/2026) más lo publicado el 10–11/12/2026. Los añadidos llevan la etiqueta «oficial» o «foros».",
    "en": "Content of the PDF compendium (4 Dec 2026) plus what was released on 10–11 Dec 2026. Additions are tagged “official” or “forums”."
@@ -60,6 +60,16 @@ window.LORE = {
     "name": "Arca Live — 이번 스토리에서 나온 신캐 떡밥들",
     "url": "https://arca.live/b/epic7/191898917",
     "src": "f"
+   },
+   {
+    "name": "GameWith (JP) — 新★5英雄「ニル」実装 (18/12/2026)",
+    "url": "https://gamewith.jp/gamedb/4934/articles/67582",
+    "src": "o"
+   },
+   {
+    "name": "Wikitree — 신규 영웅 5종 공개 (E7WC 2026, 28/11/2026)",
+    "url": "https://www.wikitree.co.kr/articles/1178759",
+    "src": "o"
    }
   ],
   "lanes": [
@@ -102,6 +112,13 @@ window.LORE = {
     "name": {
      "es": "Anuncio del elemento Aether",
      "en": "Aether element announced"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "name": {
+     "es": "Nil disponible",
+     "en": "Nil released"
     }
    }
   ]
@@ -504,8 +521,8 @@ window.LORE = {
        "type": "bullet",
        "src": "f",
        "text": {
-        "es": "Episodio 6, Parte 2: Taranor y Psyche. Kayron muere a manos de Nil, siervo de Nihilum, y Nihilum aparece al final.",
-        "en": "Episode 6, Part 2: Taranor and Psyche. Kayron dies at the hands of Nil, Nihilum's servant, and Nihilum appears at the end."
+        "es": "Episodio 6, Parte 2: Taranor y Psyche. Kayron fracasa y muere a manos de Nil, de Nihilum; Ras se queda en Taranor.",
+        "en": "Episode 6, Part 2: Taranor and Psyche. Kayron fails and dies at the hands of Nil, of Nihilum; Ras stays in Taranor."
        },
        "spoiler": true
       }
@@ -5643,6 +5660,15 @@ window.LORE = {
         "en": "Ivana finds that the returnees are homunculi with trapped souls. The crowd does not believe her, and Charles plans for part of the party to pretend to return to Ezera while the rest hide."
        },
        "spoiler": true
+      },
+      {
+       "type": "bullet",
+       "src": "f",
+       "text": {
+        "es": "Según NamuWiki, Psyche recibe a Kayron en la villa de Ravenwood, a las afueras de Revenbloy, y se burla de él abiertamente. Es Ras quien toma el mando de la investigación y a quien Nil envenena y secuestra; Charles e Iseria fingen retirarse.",
+        "en": "According to NamuWiki, Psyche receives Kayron at the Ravenwood villa outside Revenbloy and openly mocks him. Ras is the one who takes charge of the investigation and whom Nil poisons and kidnaps; Charles and Iseria fake a withdrawal."
+       },
+       "spoiler": true
       }
      ]
     },
@@ -5659,12 +5685,31 @@ window.LORE = {
      "annex": [],
      "blocks": [
       {
-       "type": "para",
+       "type": "bullet",
        "src": "f",
        "text": {
-        "es": "Sin resumen detallado todavía (NamuWiki solo tiene el título). Ver «Lo que cuentan los foros».",
-        "en": "No detailed summary yet (NamuWiki only lists the title). See “What the forums report”."
-       }
+        "es": "Mercedes y los suyos llegan al escondite de Dagger Sicar en un laboratorio cerrado, pero Nil, Ravi y Fridwen ya lo atacaron. Aparece Pene con los clones de Sez y casi acaba con todos: sus «hermanos» son clones de Alpha, el Sez original, que murió. Una llamada de Kayron se lleva a Nil.",
+        "en": "Mercedes and her group reach Dagger Sicar's hideout in a sealed laboratory, but Nil, Ravi and Fridwen have already attacked it. Pene appears with the Sez clones and nearly kills everyone: her “brothers” are clones of Alpha, the original Sez, who died. A summons from Kayron pulls Nil away."
+       },
+       "spoiler": true
+      },
+      {
+       "type": "bullet",
+       "src": "f",
+       "text": {
+        "es": "Nggdrasil captura a Ras, le quita su poder y le muestra pesadillas de Herederos caídos. Psyche lo rescata y lo lleva a su villa, donde Ras se encuentra con Eligos, Krau y Ziegfried.",
+        "en": "Nggdrasil captures Ras, strips his power and shows him nightmares of fallen Heirs. Psyche rescues him and takes him to her villa, where Ras finds Eligos, Krau and Ziegfried."
+       },
+       "spoiler": true
+      },
+      {
+       "type": "bullet",
+       "src": "f",
+       "text": {
+        "es": "El pasado de Psyche: sus padres intentaron conseguirle el trono con magia negra. Nació con una discapacidad y una maldición, se hizo rica y se volvió admiradora devota de Friedrich. Cuando Kayron se llevó a Friedrich, Psyche aceptó ayudarlo a cambio de que se lo devolviera, pero Kayron rompió el trato. Psyche les dice que Friedrich está en el Laboratorio Cero y les abre un pasadizo secreto.",
+        "en": "Psyche's past: her parents tried to win her the throne through black magic. She was born with a disability and a curse, grew rich and became a devoted admirer of Friedrich. When Kayron took Friedrich, Psyche agreed to help him in exchange for Friedrich's return, but Kayron broke the deal. Psyche tells them Friedrich is in the Zero Laboratory and opens a secret passage for them."
+       },
+       "spoiler": true
       }
      ]
     },
@@ -5681,12 +5726,31 @@ window.LORE = {
      "annex": [],
      "blocks": [
       {
-       "type": "para",
+       "type": "bullet",
        "src": "f",
        "text": {
-        "es": "Sin resumen detallado todavía.",
-        "en": "No detailed summary yet."
-       }
+        "es": "En el laboratorio encuentran a Friedrich enloquecido, custodiado por Sigret, que lo protege desde que Kayron la revivió. Sigret explica que el alma de un homúnculo solo imita la memoria del cuerpo: cuando el cuerpo muere, el alma desaparece.",
+        "en": "In the laboratory they find Friedrich driven mad, guarded by Sigret, who has protected him since Kayron revived her. Sigret explains that a homunculus's soul only imitates the body's memory: when the body dies, the soul is gone."
+       },
+       "spoiler": true
+      },
+      {
+       "type": "bullet",
+       "src": "f",
+       "text": {
+        "es": "Dürkel aparece incrustado en una pared, revivido por Kayron como Dust Walker. Revela la «maldición de delegación del karma»: la culpa de Alfred se traspasó a Psyche. Friedrich lo enfrenta por engañarse a sí mismo y Krau mata a Dürkel.",
+        "en": "Dürkel is found embedded in a wall, revived by Kayron as a Dust Walker. He reveals the “karma proxy curse”: Alfred's guilt was shifted onto Psyche. Friedrich confronts him for deceiving himself, and Krau kills Dürkel."
+       },
+       "spoiler": true
+      },
+      {
+       "type": "bullet",
+       "src": "f",
+       "text": {
+        "es": "Antes de morir, Dürkel habla del Observador Interdimensional y del «Entre-Dimensiones» (el más allá), donde están las almas de los seis Archidemonios, y confiesa que Kayron lo engañó para quedarse con sus archivos. Atacan los clones: Lidica invoca a Pene y a los Sez para contener a los homúnculos, y Ras y Krau parten hacia Revenbloy.",
+        "en": "Before dying, Dürkel speaks of the Inter-dimensional Observer and the “Between-Dimension” (the afterlife), where the souls of the six Archdemons are, and admits Kayron tricked him into handing over his files. Clones attack: Lidica summons Pene and the Sez to hold off the homunculi, and Ras and Krau head for Revenbloy."
+       },
+       "spoiler": true
       }
      ]
     },
@@ -5703,12 +5767,31 @@ window.LORE = {
      "annex": [],
      "blocks": [
       {
-       "type": "para",
+       "type": "bullet",
        "src": "f",
        "text": {
-        "es": "Sin resumen detallado todavía.",
-        "en": "No detailed summary yet."
-       }
+        "es": "Charles e Iseria rodean Revenbloy con sus tropas. En la hora del té de Psyche, Kayron revela que la mayoría de los nobles eran homúnculos con almas forzadas dentro y los convierte en monstruos. Psyche huye, un muro parecido a Nggdrasil la drena y la atrapan.",
+        "en": "Charles and Iseria surround Revenbloy with their forces. At Psyche's afternoon tea, Kayron reveals that most of the nobles were homunculi with souls forced into them, and turns them into monsters. Psyche flees, is drained by a Nggdrasil-like wall and is caught."
+       },
+       "spoiler": true
+      },
+      {
+       "type": "bullet",
+       "src": "f",
+       "text": {
+        "es": "Tenebria revela que Fridwen era una ilusión que Psyche mantenía desde la infancia. Kayron obliga a Psyche a beber la «Esencia de la Riqueza» y ella se convierte en un dios artificial, una Semidiosa, que abre una grieta hacia el Entre-Dimensiones.",
+        "en": "Tenebria reveals that Fridwen was an illusion Psyche had kept up since infancy. Kayron forces Psyche to drink the “Essence of Wealth” and she becomes an artificial god, a Demigod, who opens a rift into the Between-Dimension."
+       },
+       "spoiler": true
+      },
+      {
+       "type": "bullet",
+       "src": "f",
+       "text": {
+        "es": "Ras entra al palacio, pelea contra Kayron y pierde. Kayron cuenta su historia: el primer Pacto derrotó a los seis Archidemonios y él esperó a que los humanos se volvieran contra los dioses. El palacio se derrumba y el grupo cae bajo tierra.",
+        "en": "Ras storms the palace, fights Kayron and loses. Kayron tells his story: the first Covenant defeated the six Archdemons, and he waited for humans to turn against the gods. The palace collapses and the group falls underground."
+       },
+       "spoiler": true
       }
      ]
     },
@@ -5725,12 +5808,62 @@ window.LORE = {
      "annex": [],
      "blocks": [
       {
-       "type": "para",
+       "type": "bullet",
        "src": "f",
        "text": {
-        "es": "Sin resumen detallado todavía.",
-        "en": "No detailed summary yet."
-       }
+        "es": "En el fondo, Ras pierde la esperanza. Estelle le da una bofetada e Iseria le recuerda que los compañeros hacen soportable el miedo, y Ras se levanta otra vez. La guadaña de Sigret corta a Nggdrasil y libera a Psyche; Friedrich le pide perdón y promete protegerla.",
+        "en": "At the bottom, Ras loses hope. Estelle slaps him and Iseria reminds him that comrades make fear bearable, and Ras rises again. Sigret's scythe cuts Nggdrasil and frees Psyche; Friedrich apologises to her and promises to protect her."
+       },
+       "spoiler": true
+      },
+      {
+       "type": "bullet",
+       "src": "f",
+       "text": {
+        "es": "El plan de Kayron fracasa. Ras insiste en que los humanos pueden ser más que desesperación, y en su última conversación Kayron revela que renunció a todo su ser y que la vieja pregunta de Lisette sigue sin respuesta dentro de él.",
+        "en": "Kayron's plan fails. Ras insists that humans can be more than despair, and in their final conversation Kayron reveals that he gave up his whole self and that Lisette's old question is still unanswered inside him."
+       },
+       "spoiler": true
+      },
+      {
+       "type": "bullet",
+       "src": "f",
+       "text": {
+        "es": "Ras y Friedrich salen del castillo en ruinas. Friedrich vuelve al trono y Ras decide quedarse en Taranor para enseñarle a Psyche a controlar su poder. Pero la voz interior de Ras se divide: aparece otro Ras que dice que el Ras que conocían está roto y se va de largas «vacaciones».",
+        "en": "Ras and Friedrich leave the crumbling castle. Friedrich is restored to the throne and Ras decides to stay in Taranor to teach Psyche to control her power. But Ras's inner voice splits: another Ras appears, says the Ras they knew is broken, and leaves for a long “vacation”."
+       },
+       "spoiler": true
+      }
+     ]
+    },
+    {
+     "id": "ep6b-epi",
+     "kind": "section",
+     "num": null,
+     "new": true,
+     "title": {
+      "es": "Epílogo",
+      "en": "Epilogue"
+     },
+     "annex": [],
+     "blocks": [
+      {
+       "type": "bullet",
+       "src": "f",
+       "text": {
+        "es": "Tenebria atrapa a Kayron mientras cae. Él le entrega el Observador Interdimensional, un fragmento del Grial Negro y la semilla de Nggdrasil, y le pide que complete a los seis Semidioses.",
+        "en": "Tenebria catches the falling Kayron. He hands her the Inter-dimensional Observer, a Black Grail fragment and the Nggdrasil seed, and asks her to complete the six Demigods."
+       },
+       "spoiler": true
+      },
+      {
+       "type": "bullet",
+       "src": "f",
+       "text": {
+        "es": "Nil revela que es «Nil de Nihilum, la Estrella del Caos» y mata a Kayron, cuyo cuerpo se convierte en ceniza. Se queda con los objetos y prepara un nuevo plan; Tenebria no puede con ella.",
+        "en": "Nil reveals herself as “Nil of Nihilum, the Star of Chaos” and kills Kayron, whose body turns to ash. She takes the items and sets a new scheme in motion; Tenebria is overpowered."
+       },
+       "spoiler": true
       }
      ]
     },
@@ -5740,8 +5873,8 @@ window.LORE = {
      "num": null,
      "new": true,
      "title": {
-      "es": "Lo que cuentan los foros coreanos del arco completo",
-      "en": "What Korean forums report about the whole arc"
+      "es": "Primeras impresiones en foros coreanos (11/12)",
+      "en": "First impressions on Korean forums (11 Dec)"
      },
      "annex": [],
      "blocks": [
@@ -5749,8 +5882,8 @@ window.LORE = {
        "type": "bullet",
        "src": "f",
        "text": {
-        "es": "Kayron pierde casi todo su poder a manos de Nggdrasil y confiesa que su verdadero objetivo no es destruir Orbis sino salvar a la diosa Diche. Nil lo oye y lo decapita, y se queda con su dispositivo de observación, las seis almas demoníacas y los Ejecutores.",
-        "en": "Kayron loses most of his power to Nggdrasil and admits that his real goal is not to destroy Orbis but to save the goddess Diche. Nil hears this, beheads him and takes his observation device, the six demon souls and the Executors."
+        "es": "Los foros explican así el papel de Nil: como servidora de Nihilum busca los fragmentos de Prima, y por eso, a diferencia de otros Acólitos, siempre atacaba Dun Blyraia, cuyo Árbol del Mundo nació de uno de ellos.",
+        "en": "Forums explain Nil's role this way: as a servant of Nihilum she hunts Prima's fragments, which is why, unlike other Acolytes, she always attacked Dun Blyraia, whose World Tree grew from one of them."
        },
        "spoiler": true
       },
@@ -5758,8 +5891,8 @@ window.LORE = {
        "type": "bullet",
        "src": "f",
        "text": {
-        "es": "Nil (Nilgal revivido) resulta ser un servidor directo de Nihilum que busca los fragmentos de Prima: por eso, a diferencia de otros Acólitos, siempre atacaba Dun Blyraia, cuyo Árbol del Mundo nació de uno de ellos. Tenebria acaba sometiéndose a Nil.",
-        "en": "Nil (a revived Nilgal) turns out to serve Nihilum directly, hunting Prima's fragments: that is why, unlike other Acolytes, he always attacked Dun Blyraia, whose World Tree grew from one of them. Tenebria ends up submitting to Nil."
+        "es": "Ravi pelea brevemente contra el grupo y luego cambia de bando; recupera casi todos sus recuerdos y termina junto a Pyllis.",
+        "en": "Ravi briefly fights the party and then switches sides; she recovers most of her memories and ends up with Pyllis."
        },
        "spoiler": true
       },
@@ -5767,73 +5900,9 @@ window.LORE = {
        "type": "bullet",
        "src": "f",
        "text": {
-        "es": "La escena final muestra a Nihilum, la estrella primordial que destruyó a Prima.",
-        "en": "The final scene shows Nihilum, the primordial star that destroyed Prima."
-       },
-       "spoiler": true
-      },
-      {
-       "type": "bullet",
-       "src": "f",
-       "text": {
-        "es": "Ras, más emotivo desde que recibió la divinidad de Salome, sufre una escisión de su personalidad y ya no puede volver a ser como antes. Los fans especulan con un «Ras corrompido» de Oscuridad.",
-        "en": "Ras, more emotional since receiving Salome's divinity, suffers a split in his personality and can no longer go back to how he was. Fans speculate about a corrupted Dark-element Ras."
-       },
-       "spoiler": true
-      },
-      {
-       "type": "bullet",
-       "src": "f",
-       "text": {
-        "es": "Psyche despierta como semidiosa en una escena de poder a escala de una ciudad. Una mención a «seis semidioses» hace pensar a los fans que habrá más héroes Aether.",
-        "en": "Psyche awakens as a demigod in a city-scale display of power. A mention of “six demigods” leads fans to expect more Aether heroes."
-       },
-       "spoiler": true
-      },
-      {
-       "type": "bullet",
-       "src": "f",
-       "text": {
-        "es": "Nggdrasil drena a Krau, que aparece después junto a Psyche; Eligos entra en la historia por él.",
-        "en": "Nggdrasil drains Krau, who later turns up with Psyche; Eligos enters the story because of him."
-       },
-       "spoiler": true
-      },
-      {
-       "type": "bullet",
-       "src": "f",
-       "text": {
-        "es": "Friedrich, encontrado tras la Guerra del Archidemonio con la mente de un bebé, se recupera al reencontrarse con Dürkel y es restaurado en el trono de Taranor una semana después de la desaparición de Kayron.",
-        "en": "Friedrich, found after the Archdemon War with the mind of an infant, recovers after meeting Dürkel again and is restored to Taranor's throne a week after Kayron's disappearance."
-       },
-       "spoiler": true
-      },
-      {
-       "type": "bullet",
-       "src": "f",
-       "text": {
-        "es": "Ravi pelea brevemente y luego cambia de bando; recupera casi todos sus recuerdos y termina junto a Pyllis.",
-        "en": "Ravi fights briefly, then switches sides; she recovers most of her memories and ends up with Pyllis."
-       },
-       "spoiler": true
-      },
-      {
-       "type": "bullet",
-       "src": "f",
-       "text": {
-        "es": "Sigret tiene un papel más claro, Ivana cura y ayuda a identificar a los retornados, Ludwig se recupera y Charles e Iseria se ausentan un tiempo.",
-        "en": "Sigret gets a clearer role, Ivana heals and helps identify the returnees, Ludwig recovers, and Charles and Iseria leave for a while."
-       },
-       "spoiler": true
-      },
-      {
-       "type": "bullet",
-       "src": "f",
-       "text": {
-        "es": "Recepción en Corea: dividida. Se elogian las animaciones, el doblaje y el regreso de personajes del Episodio 1, pero muchos lo resumen como «cabeza de dragón, cola de serpiente» (empieza fuerte y termina flojo) y critican que las motivaciones de Psyche quedan poco claras.",
-        "en": "Reception in Korea: divided. Animation, voice acting and the return of Episode 1 characters are praised, but many sum it up as “dragon's head, snake's tail” (strong start, weak finish) and feel Psyche's motivations are unclear."
-       },
-       "spoiler": true
+        "es": "Recepción dividida: se elogian las animaciones, el doblaje y el regreso de personajes del Episodio 1, pero muchos lo resumen como «cabeza de dragón, cola de serpiente» (empieza fuerte y termina flojo).",
+        "en": "Divided reception: animation, voice acting and the return of Episode 1 characters are praised, but many sum it up as “dragon's head, snake's tail” (strong start, weak finish)."
+       }
       }
      ]
     },
@@ -5854,6 +5923,31 @@ window.LORE = {
        "text": {
         "es": "Psyche: Caballera 5★ del nuevo elemento Aether. En su estado normal reduce un 100% todos los aumentos de barra de acción de todos los héroes; con su tercera habilidad, «Hora del Fin», se transforma en «Trascendente», cambia sus dos primeras habilidades y ataca a todos los enemigos según su defensa.",
         "en": "Psyche: 5★ Knight of the new Aether element. In her normal state she reduces all Combat Readiness gains for every hero by 100%; with her third skill, “Time of Doom”, she transforms into a “Transcendent”, changing her first two skills and hitting all enemies based on her Defense."
+       }
+      },
+      {
+       "type": "bullet",
+       "src": "o",
+       "text": {
+        "es": "Nil: héroe 5★ de Tierra, clase Sacerdote, disponible desde el 18/12/2026. Usa venenos que penetran la defensa y un efecto propio, «Niebla venenosa», que afecta a todos los héroes menos a ella, aliados incluidos.",
+        "en": "Nil: 5★ Earth Priest hero, available since 18 Dec 2026. She uses Defense-piercing poisons and a unique lasting effect, “Poison Mist”, that affects every hero but herself, allies included."
+       }
+      },
+      {
+       "type": "bullet",
+       "src": "o",
+       "text": {
+        "es": "Según el anuncio oficial de Nil, es Nilgal, el Acólito del veneno que invadió Dun Blyraia en la Guerra del Archidemonio, revivido por Kayron en el cuerpo de una niña.",
+        "en": "According to Nil's official announcement, she is Nilgal, the Acolyte of poison who invaded Dun Blyraia in the Archdemon War, revived by Kayron in a young girl's body."
+       },
+       "spoiler": true
+      },
+      {
+       "type": "bullet",
+       "src": "o",
+       "text": {
+        "es": "También son jugables, según lo anunciado el 28/11/2026: Scythe of Illusion Sigret, Apostle of the End Kayron y Azure Blood Dancer Ravi. Su fecha de salida aún no está confirmada.",
+        "en": "Also playable, as announced on 28 Nov 2026: Scythe of Illusion Sigret, Apostle of the End Kayron and Azure Blood Dancer Ravi. Their release dates are not confirmed yet."
        }
       },
       {
@@ -5951,7 +6045,7 @@ window.LORE = {
     "heroes": [
      "Psyche",
      "Nil",
-     "Ravi"
+     "Sigret"
     ]
    }
   },
@@ -6138,8 +6232,8 @@ window.LORE = {
      "num": null,
      "new": true,
      "title": {
-      "es": "Actualización tras la Parte 2 (11/12/2026)",
-      "en": "Update after Part 2 (11 Dec 2026)"
+      "es": "Actualización tras la Parte 2 (26/12/2026)",
+      "en": "Update after Part 2 (26 Dec 2026)"
      },
      "annex": [],
      "blocks": [
@@ -6147,8 +6241,8 @@ window.LORE = {
        "type": "bullet",
        "src": "f",
        "text": {
-        "es": "◆ Nihilum entra en escena y Nil se queda con los recursos de Kayron: la amenaza principal pasa del Archidemonio a la Nebulosa Oscura.",
-        "en": "◆ Nihilum takes the stage and Nil holds Kayron's assets: the main threat shifts from the Archdemon to the Dark Nebula."
+        "es": "◆ Kayron muere, pero antes le encarga a Tenebria completar a los seis Semidioses; Nil, de Nihilum, se queda con sus herramientas. La amenaza principal pasa del Archidemonio a la Nebulosa Oscura.",
+        "en": "◆ Kayron dies, but first he tasks Tenebria with completing the six Demigods; Nil, of Nihilum, ends up with his tools. The main threat shifts from the Archdemon to the Dark Nebula."
        },
        "spoiler": true
       },
@@ -6156,8 +6250,8 @@ window.LORE = {
        "type": "bullet",
        "src": "f",
        "text": {
-        "es": "◆ Kayron muere diciendo que quería salvar a Diche: queda abierta la pregunta de quién liberará a la diosa, y si su muerte es definitiva.",
-        "en": "◆ Kayron dies saying he wanted to save Diche: it remains open who will free the goddess, and whether his death is final."
+        "es": "◆ Las almas de los seis Archidemonios están en el Entre-Dimensiones, y Psyche abrió una grieta hacia ese lugar.",
+        "en": "◆ The souls of the six Archdemons are in the Between-Dimension, and Psyche opened a rift into it."
        },
        "spoiler": true
       },
@@ -6165,8 +6259,8 @@ window.LORE = {
        "type": "bullet",
        "src": "f",
        "text": {
-        "es": "◆ La escisión de la personalidad de Ras y la divinidad que le devolvió Salome quedan sin resolver.",
-        "en": "◆ Ras's split personality and the divinity Salome returned to him are left unresolved."
+        "es": "◆ El otro Ras que se fue de «vacaciones», y la divinidad que Salome le devolvió, quedan sin resolver. Ras se queda en Taranor con Psyche.",
+        "en": "◆ The other Ras who left on “vacation”, and the divinity Salome returned, are left unresolved. Ras stays in Taranor with Psyche."
        },
        "spoiler": true
       },
@@ -6174,8 +6268,8 @@ window.LORE = {
        "type": "bullet",
        "src": "f",
        "text": {
-        "es": "? Los «seis semidioses» y el elemento Aether apuntan a más héroes como Psyche.",
-        "en": "? The “six demigods” and the Aether element point to more heroes like Psyche."
+        "es": "? Los «seis Semidioses» y el elemento Aether apuntan a más héroes como Psyche.",
+        "en": "? The “six Demigods” and the Aether element point to more heroes like Psyche."
        },
        "spoiler": true
       },

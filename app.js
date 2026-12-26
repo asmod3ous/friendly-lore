@@ -9,7 +9,7 @@ const UI = {
   all:"Todo",chr:"Cronología interna",rel:"Orden de publicación",hidden:"Mostrar historias ocultas",expand:"Abrir todo",collapse:"Cerrar todo",
   pub:"Publicado",place:"Escenario",annex:"Anexo de personajes",ch:"Capítulo",o:"oficial",f:"foros",new:"NUEVO",
   none:"Nada coincide con la búsqueda.",summary:"Cronología resumida",chars:n=>`${n} personajes en los anexos`,appears:"Aparece en",
-  nh:"Ya disponible: Episodio 6, Parte 2 «Apocalipsis de Ceniza»",np:"Capítulos 5–9, desde el 10–11/12/2026. Los detalles de la historia están ocultos para no arruinarte nada: actívalos con «Mostrar spoilers» cuando la hayas jugado.",go:"Ver Parte 2",
+  nh:"Ya disponible: Episodio 6, Parte 2 «Apocalipsis de Ceniza»",np:"Capítulos 5–9, desde el 10–11/12/2026. Nil ya es jugable (18/12). Los resúmenes de todos los capítulos y el epílogo están ocultos para no arruinarte nada: actívalos con «Mostrar spoilers» cuando la hayas jugado.",go:"Ver Parte 2",
   spoil:"Mostrar spoilers",spo:"Spoiler · toca para ver",cal:{all:"Todo",year:"Año",month:"Mes",ongoing:"En curso",days:"d",open:"Abrir en la línea de tiempo",note:"Barras: desde el estreno de cada arco hasta el siguiente. Toca una barra para abrirla."},
   foot:"Proyecto de fans sin relación con Smilegate. Base de datos: data/lore.json. Los textos marcados «foros» son resúmenes de fans del día del estreno y pueden contener errores.",
   dbh:"La base de datos",dbp:"Todo el contenido está en data/lore.json (y una copia en data/lore.js para abrir la página sin servidor). Cada texto tiene sus campos es y en; los añadidos posteriores al PDF llevan new:true y src (\"o\" oficial, \"f\" foros).",srcs:"Fuentes de los añadidos de diciembre"},
@@ -18,7 +18,7 @@ const UI = {
   all:"All",chr:"In-world chronology",rel:"Release order",hidden:"Show hidden stories",expand:"Expand all",collapse:"Collapse all",
   pub:"Released",place:"Setting",annex:"Character annex",ch:"Chapter",o:"official",f:"forums",new:"NEW",
   none:"Nothing matches your search.",summary:"Timeline at a glance",chars:n=>`${n} characters in the annexes`,appears:"Appears in",
-  nh:"Now available: Episode 6, Part 2 “Ashen Apocalypse”",np:"Chapters 5–9, out since 10–11 Dec 2026. Story details are hidden so nothing gets spoiled: turn on “Show spoilers” once you've played it.",go:"Go to Part 2",
+  nh:"Now available: Episode 6, Part 2 “Ashen Apocalypse”",np:"Chapters 5–9, out since 10–11 Dec 2026. Nil is now playable (18 Dec). Summaries of every chapter and the epilogue are hidden so nothing gets spoiled: turn on “Show spoilers” once you've played it.",go:"Go to Part 2",
   spoil:"Show spoilers",spo:"Spoiler · tap to reveal",cal:{all:"All",year:"Year",month:"Month",ongoing:"Ongoing",days:"d",open:"Open in the timeline",note:"Bars run from each arc's release to the next one. Tap a bar to open it."},
   foot:"Fan project, not affiliated with Smilegate. Database: data/lore.json. Text tagged “forums” comes from launch-day fan summaries and may contain mistakes.",
   dbh:"The database",dbp:"All content lives in data/lore.json (with a copy in data/lore.js so the page opens without a server). Every text has es and en fields; additions made after the PDF carry new:true and src (\"o\" official, \"f\" forums).",srcs:"Sources for the December additions"}};
